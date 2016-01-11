@@ -8,6 +8,8 @@
 **Technologies Used**
 
 * Java 7 
-* Window Builder
-* JAXB
+* Window Builder -Swing
+* JAXB - Marshal & Unmarshall the feed from cricinfo
 * Resource Bundle
+
+Score & news source by [cricinfo.com](cricinfo.com)
